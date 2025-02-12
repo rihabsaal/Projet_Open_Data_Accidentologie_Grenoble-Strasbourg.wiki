@@ -21,3 +21,9 @@ Situation_Accident |   | 'Sur chaussée', 'Sur piste cyclable', 'Sur trottoir
 coord | Les coordonnées de l’accident | concaténation des colonnes Longitude-Latitude Sous la forme
 Métropole | à quel métropole appartient la ville | 'Grenoble', 'Autre', 'Strasbourg'
 
+# Population des villes
+|Nom|Signification|Commentaire sur les données|
+|-----|-----|----|
+|Métropole|   
+|Année|
+|Population|
