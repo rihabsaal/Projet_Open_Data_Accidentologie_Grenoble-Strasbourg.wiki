@@ -27,7 +27,7 @@ Ce fichier a été créé manuellement à partir des données disponibles sur le
 
 <u><em>Fichier evolution_pratique_velo_strasbourg.csv</em></u>   
 **Contenu :**  
-Ce fichier représente l’estimation de l’évolution de la pratique du vélo annuellement à Strasbourg entre 2014 et 2022. 
+Ce fichier représente l’estimation de l’évolution de la pratique du vélo annuellement à Strasbourg entre 2014 et 2022.  
 **Source originelle :**  
 Ce fichier a été créé manuellement à partir des données disponibles sur le rapport[ ADEUS](https://www.adeus.org/wp-content/uploads/Rapport-ODM_2023.pdf) : https://www.adeus.org/wp-content/uploads/Rapport-ODM_2023.pdf  
 **Taille :** 1 Ko
