@@ -27,3 +27,43 @@ Métropole | à quel métropole appartient la ville | 'Grenoble', 'Autre', 'Str
 |Métropole|   
 |Année|
 |Population|
+
+
+# Aménagement cyclable des villes
+## Grenoble
+Nom|Signification|Commentaire Données
+|---|---|-----|
+id|
+coord|
+annee_maj|
+categorie|
+geometrie|
+longitude|
+latitude|
+code_postal|
+
+## Strasbourg
+Nom|Signification|Commentaire Données
+|---|---|-----|
+id
+vitesse_trafic
+date_mise_a_jour
+code_commune_droite
+amenagement_droite
+statut_droite
+regime_droite
+sens_droite
+largeur_droite
+code_commune_gauche
+amenagement_gauche
+statut_gauche
+source_donnee
+projet
+reference_geo
+forme_geometrique
+coordonnees
+longitude
+latitude
+code_postal     
+     
+#Déplacement à vélo
