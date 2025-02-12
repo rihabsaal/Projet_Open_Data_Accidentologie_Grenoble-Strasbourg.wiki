@@ -9,25 +9,20 @@ Mots clés : accidents, vélo, cyclable, aménagement, pistes, population
 Ce fichier représente les accidents, de 2005 à 2021, dans lesquels au moins une personne à vélo a été impliquée.  
 **Source originelle :**  
 Ce dataset a été utilisé et construit grâce au jeu de donnée pouvant être trouvé sur site Open Data Koumoul : https://opendata.koumoul.com/datasets/accidents-velos  
-**Taille :** 518 Ko
-
-<u><em>Fichier amg_cycl_gre.csv</em></u>  
-**Contenu :**  
-Ce fichier représente les aménagements cyclables et leurs coordonnées GPS dans la ville de Grenoble.  
-**Taille :** 372 Ko  
+**Taille :** 518 Ko 
 
 <u><em>Fichier pistes_strasbourg.csv</em></u>  
 **Contenu :**  
-Ce fichier représente les aménagements cyclables et leurs coordonnées GPS dans la ville et l'eurométropole de Strasbourg.  
+Ce fichier représente les données nettoyées du fichier amg_cycl_str.csv sur les aménagements cyclables et leurs coordonnées GPS dans la ville et l'eurométropole de Strasbourg.  
+**Source originelle :**
+Vient de l'Open Data : amg_cycl_str.csv  
 **Taille :** 5393 Ko  
 
-<u><em>Fichier evolution_pratique_velo_grenoble.csv</em></u>
-  
+<u><em>Fichier evolution_pratique_velo_grenoble.csv</em></u>  
 **Contenu :**  
 Ce fichier représente le nombre de déplacements, par jour, à vélo dans le département de l’Isère entre 2008 et 2019. Une multiplication par 365 a été faite pour avoir le nombre de déplacements annuellement.  
 **Source originelle :**  
-Ce fichier a été créé manuellement à partir des données disponibles sur le rapport[ CEREMA](https://www.cerema.fr/system/files/documents/2020/10/2020-10-13_grenoble-mple_obsmma.pdf) : https://www.cerema.fr/system/files/documents/2020/10/2020-10-13_grenoble-mple_obsmma.pdf
-  
+Ce fichier a été créé manuellement à partir des données disponibles sur le rapport[ CEREMA](https://www.cerema.fr/system/files/documents/2020/10/2020-10-13_grenoble-mple_obsmma.pdf) : https://www.cerema.fr/system/files/documents/2020/10/2020-10-13_grenoble-mple_obsmma.pdf  
 **Taille :** 1 Ko
 
 <u><em>Fichier evolution_pratique_velo_strasbourg.csv</em></u>   
@@ -40,6 +35,8 @@ Ce fichier a été créé manuellement à partir des données disponibles sur le
 <u><em>Fichier pistes_grenoble.csv</em></u>  
 **Contenu :**  
 Ce fichier représente les données nettoyées du fichier amg_cycl_gre.csv sur les aménagements cyclables et leurs coordonnées GPS dans la ville de Grenoble.  
+**Source originelle :**  
+Vient de l'Open Data : amg_cycl_gre.csv</em></u>  
 **Taille :** 400 Ko
 
 <u><em>Fichier Population_gre_str.xlsx</em></u>  
