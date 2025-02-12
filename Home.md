@@ -1,1 +1,0 @@
-Bienvenue sur le Wiki repondant à vos questions techniques concernant ce projet. Vous voulez savoir d'où viennent les données, comment ont-elles été traités, quelles données ont été utilisés dans les calculs vous voici au bon endroit.  
