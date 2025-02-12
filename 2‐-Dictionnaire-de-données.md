@@ -1,6 +1,6 @@
 # Accident de vélo
 
-| Nom  | Signification | Commentaire Données |
+| Nom  | Signification | Commentaire sur les Données |
 | :--------------- |:---------------| :-----|
 Identifiant_Accident | L’identifiant de l’accident dans le BAAS | 2*10^11
 date | la date de l’accident | Entre le 04/01/2005 et 28/12/2021
@@ -22,7 +22,7 @@ coord | Les coordonnées de l’accident | concaténation des colonnes Longitude
 Métropole | à quel métropole appartient la ville | 'Grenoble', 'Autre', 'Strasbourg'
 
 # Population des villes
-|Nom|Signification|Commentaire sur les données|
+| Nom  | Signification | Commentaire sur les Données |
 |-----|-----|----|
 |Métropole|   
 |Année|
@@ -31,7 +31,7 @@ Métropole | à quel métropole appartient la ville | 'Grenoble', 'Autre', 'Str
 
 # Aménagement cyclable des villes
 ## Grenoble
-Nom|Signification|Commentaire Données
+| Nom  | Signification | Commentaire sur les Données |
 |---|---|-----|
 id|
 coord|
@@ -43,7 +43,7 @@ latitude|
 code_postal|
 
 ## Strasbourg
-Nom|Signification|Commentaire Données
+| Nom  | Signification | Commentaire sur les Données |
 |---|---|-----|
 id
 vitesse_trafic
@@ -67,3 +67,18 @@ latitude
 code_postal     
      
 #Déplacement à vélo
+## Grenoble
+
+| Nom  | Signification | Commentaire sur les Données |
+-- | -- | --
+DEP |   |  
+Annee |   |  
+Nombre de deplacements en velo |   |  
+
+##Strasbourg
+| Nom  | Signification | Commentaire sur les Données |
+-- | -- | --
+DEP |   |  
+Annee |   |  
+Moyenne par jour |   |  
+Estimation annuelle (365 jours) |   |  
