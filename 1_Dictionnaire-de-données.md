@@ -27,34 +27,34 @@ Métropole | à quel métropole appartient la ville | 'Grenoble', 'Autre', 'Str
 ## Grenoble
 | Nom  | Signification | Commentaire sur les Données |
 |---|---|-----|
-id|
-coord|
-annee_maj|
+id| identifiant de l'aménagement| 
+coord| coordonées de l'aménagement |
+annee_maj| Année de mise à jour|
 categorie|
-geometrie|
-longitude|
-latitude|
-code_postal|
+geometrie| forme géométrique de l'aménagement | exemple : ligne
+longitude| longitudinales de l'aménagement |
+latitude|latitudes de l'aménagement |
+code_postal| code postal d'où se trouve l'aménagement
 
 ## Strasbourg
 | Nom  | Signification | Commentaire sur les Données |
 |---|---|-----|
-id
-vitesse_trafic
-date_mise_a_jour
-code_commune_droite
-amenagement_droite
+id | identifiant de l'aménagement
+vitesse_trafic | vitesse sur cet aménagement
+date_mise_a_jour | date de mise à jour 
+code_commune_droite | code de la ville où se trouve l'aménagement
+amenagement_droite | type d'aménagement 
 statut_droite
 regime_droite
-sens_droite
+sens_droite | sens de l'aménagement |
 largeur_droite
 code_commune_gauche
 amenagement_gauche
 statut_gauche
 source_donnee
-projet
-reference_geo
-forme_geometrique
+projet | projet à l'origine de l'aménagement
+reference_geo 
+forme_geometrique 
 coordonnees
 longitude
 latitude
@@ -65,14 +65,14 @@ code_postal
 
 | Nom  | Signification | Commentaire sur les Données |
 -- | -- | --
-DEP |   |  
-Annee |   |  
-Nombre de deplacements en velo |   |  
+DEP | Numéro de département  | 38  
+Annee |  Année  |  
+Nombre de deplacements en velo | Nombre de déplacements à vélo à l'année t  |  
 
 ## Strasbourg
 | Nom  | Signification | Commentaire sur les Données |
 -- | -- | --
-DEP |   |  
-Annee |   |  
-Moyenne par jour |   |  
-Estimation annuelle (365 jours) |   |  
+DEP | Le département  |  67
+Annee | Année  |  
+Moyenne par jour |  Moyenne quotidienne |  
+Estimation annuelle (365 jours) | Une estimation du Nombre de déplacements à vélo à l'année t  |  = Moyenne par jour * 365
