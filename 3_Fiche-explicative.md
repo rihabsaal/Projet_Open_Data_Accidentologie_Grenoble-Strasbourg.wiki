@@ -3,7 +3,7 @@
 Face aux défis environnementaux croissants, le vélo occupe une place centrale dans les politiques de transport urbain, en tant que moyen de déplacement écologique et efficace. Pourtant, malgré ses nombreux avantages, son adoption reste freinée par un sentiment d'insécurité, souvent cité par les non-pratiquants. 
 Les fichiers ci-dessous seront utilisés pour analyser et mettre en relation l’accidentologie liée aux vélos, le nombre de cyclistes et les budgets pour des projets cyclables alloués, à Grenoble et à Strasbourg, afin d’en construire un tableau de bord. Ainsi, les politiques publiques locales pourront s'améliorer et continuer leurs efforts concernant la sécurité les cyclistes. 
  
-Mots clés : accidents, vélo, cyclable, aménagement, pistes, population
+Mots clés : accidents, vélo, cyclable, aménagement, pistes, population, opendatauniversity
 
 **Les fichiers utilisés :**
 
