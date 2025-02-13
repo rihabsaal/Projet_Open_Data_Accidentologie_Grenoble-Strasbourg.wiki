@@ -103,10 +103,6 @@ codes_insee_eurometropole_strasbourg = [
 * Calcul du nombre d'accidents par métropole par types d'infrastructure
 * Calcul du nombre d'accidents par métropole par situations lors de l'accident
 
-# [Population des métropoles](https://github.com/rihabsaal/Projet_Open_Data_Accidentologie_Grenoble-Strasbourg/wiki/0_Fiche-de-maintenance#population-des-m%C3%A9tropoles)  
-**Source:** [INSEE](https://www.data.gouv.fr/fr/datasets/accidents-de-velo/)  
-Traitement appliqué : 
-* 
 
 
 # [Aménagement cyclable des métropoles](https://github.com/rihabsaal/Projet_Open_Data_Accidentologie_Grenoble-Strasbourg/wiki/0_Fiche-de-maintenance#am%C3%A9nagement-cyclable-des-m%C3%A9tropoles)  
@@ -142,6 +138,3 @@ Traitement appliqué :
 **Source:**
 Ce fichier a été créé manuellement à partir des données disponibles sur le rapport [CEREMA](https://www.cerema.fr/system/files/documents/2020/10/2020-10-13_grenoble-mple_obsmma.pdf)
 Ce fichier a été créé manuellement à partir des données disponibles sur le rapport [ADEUS](https://www.adeus.org/wp-content/uploads/Rapport-ODM_2023.pdf) Traitement appliqué : 
--
--
--
