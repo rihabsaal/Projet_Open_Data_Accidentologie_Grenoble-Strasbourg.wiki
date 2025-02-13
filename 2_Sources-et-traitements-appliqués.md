@@ -112,6 +112,10 @@ Traitement appliqué :
 # [Aménagement cyclable des métropoles](https://github.com/rihabsaal/Projet_Open_Data_Accidentologie_Grenoble-Strasbourg/wiki/0_Fiche-de-maintenance#am%C3%A9nagement-cyclable-des-m%C3%A9tropoles)  
 **Source:** [Aménagement à Grenoble : site métropole grenoble Alpes](https://data.metropolegrenoble.fr/visualisation/table/?id=pistes_cyclables_de_la_metropole_de_grenoble)
 Traitement appliqué : 
+* 
+
+ [Aménagement à Strasbourg: site métropole Strasbourg](https://data.strasbourg.eu/explore/dataset/amg_cycl_bnac/export/)   
+Traitement appliqué : 
 * Suppression des colonnes vides : 'id_osm','reseau_loc', 'nom_loc','num_iti', 'acces_ame', 'lumiere' ,'comm','regime_g','sens_g', 'largeur_g', 'local_g','local_d','d_service'
 * Remplacer les valeurs null par le médian pour les colonnes : 'trafic_vit','largeur_d' ou par "Inconnu" pour les colonnes : 'regime_d','sens_d'
 * Remplacer le nom des colonnes par des noms plus lisibles :   
@@ -132,11 +136,7 @@ Traitement appliqué :
     'ref_geo': 'reference_geo',  
     'Geo Shape': 'forme_geometrique',  
     'geo_point_2d': 'coordonnees'  
-
- [Aménagement à Strasbourg: site métropole Strasbourg](https://data.strasbourg.eu/explore/dataset/amg_cycl_bnac/export/)   
-Traitement appliqué : 
-*
-*
+*Changement du type de la colonne 'date_mise_a_jour' en datetime
 
 # [Déplacement à vélo dans les métropoles](https://github.com/rihabsaal/Projet_Open_Data_Accidentologie_Grenoble-Strasbourg/wiki/0_Fiche-de-maintenance#d%C3%A9placement-%C3%A0-v%C3%A9lo-dans-les-m%C3%A9tropoles)  
 **Source:** Ce fichier a été créé manuellement à partir des données disponibles sur le rapport[ CEREMA](https://www.cerema.fr/system/files/documents/2020/10/2020-10-13_grenoble-mple_obsmma.pdf) : https://www.cerema.fr/system/files/documents/2020/10/2020-10-13_grenoble-mple_obsmma.pdf
