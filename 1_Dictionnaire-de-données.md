@@ -2,7 +2,7 @@
 
 | Nom  | Signification | Commentaire sur les Données |
 | :--------------- |:---------------| :-----|
-Identifiant_Accident | L’identifiant de l’accident dans le BAAS | 2*10^11
+Identifiant_Accident|L’identifiant de l’accident dans le BAAS|2*10^11
 date | la date de l’accident | Entre le 04/01/2005 et 28/12/2021
 Annee_Accident | l’année de l’accident | Entre 2005 et 2021
 Mois_Accident | le mois de l’accident | de 1 à 12
@@ -30,11 +30,11 @@ Métropole | à quel métropole appartient la ville | 'Grenoble', 'Autre', 'Str
 id| identifiant de l'aménagement| 
 coord| coordonées de l'aménagement |
 annee_maj| Année de mise à jour|
-categorie|
+categorie| Type de voies |'chronovelo', 'voieverte', 'veloamenage', 'velononamenage','velodifficile'
 geometrie| forme géométrique de l'aménagement | exemple : ligne
 longitude| longitudinales de l'aménagement |
 latitude|latitudes de l'aménagement |
-code_postal| code postal d'où se trouve l'aménagement
+code_postal| numéro du département où se trouve l'aménagement |38
 
 ## Strasbourg
 | Nom  | Signification | Commentaire sur les Données |
@@ -44,21 +44,21 @@ vitesse_trafic | vitesse sur cet aménagement
 date_mise_a_jour | date de mise à jour 
 code_commune_droite | code de la ville où se trouve l'aménagement
 amenagement_droite | type d'aménagement 
-statut_droite
-regime_droite
-sens_droite | sens de l'aménagement |
-largeur_droite
-code_commune_gauche
-amenagement_gauche
-statut_gauche
-source_donnee
-projet | projet à l'origine de l'aménagement
-reference_geo 
-forme_geometrique 
-coordonnees
-longitude
-latitude
-code_postal     
+statut_droite | L'utilisation de la voie ou non| 'EN SERVICE'
+regime_droite | Zone spéciale | 'Inconnu', 'ZONE 30', 'ZONE DE RENCONTRE', 'ZONE PIETONNE','AIRE PIETONNE'
+sens_droite|sens de l'aménagement|'UNIDIRECTIONNEL', 'BIDIRECTIONNEL', 'Inconnu'
+largeur_droite|Largeur de la voie (en m)
+code_commune_gauche|code de la ville où se trouve l'aménagement
+amenagement_gauche|type d'aménagement
+statut_gauche|L'utilisation de la voie ou non| 'EN SERVICE'
+source_donnee|la source de la donnée
+projet|projet à l'origine de l'aménagement
+reference_geo|la référence géométrique utilisée
+forme_geometrique |les coordonnées des formes gémétriques
+coordonnees|coordonnées de l'aménagement
+longitude |longitudes de l'aménagement|
+latitude|latitudes de l'aménagement|
+code_postal|numéro du département où se trouve l'aménagement| 67
      
 # Déplacement à vélo
 ## Grenoble
