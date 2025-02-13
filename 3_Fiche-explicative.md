@@ -14,8 +14,8 @@ Ce dataset a été utilisé et construit grâce au jeu de donnée pouvant être 
 <u><em>Fichier pistes_strasbourg.csv</em></u>  
 **Contenu :**  
 Ce fichier représente les données nettoyées du fichier amg_cycl_str.csv sur les aménagements cyclables et leurs coordonnées GPS dans la ville et l'eurométropole de Strasbourg.  
-**Source originelle :**
-<u><em>amg_cycl_str.csv</em></u> qui vient de l'Open Data de Data Gouv
+**Source originelle :**  
+<u><em>amg_cycl_str.csv</em></u> qui vient de l'Open Data de Data Gouv  
 **Taille :** 5393 Ko  
 
 <u><em>Fichier evolution_pratique_velo_grenoble.csv</em></u>  
@@ -36,7 +36,7 @@ Ce fichier a été créé manuellement à partir des données disponibles sur le
 **Contenu :**  
 Ce fichier représente les données nettoyées du fichier amg_cycl_gre.csv sur les aménagements cyclables et leurs coordonnées GPS dans la ville de Grenoble.  
 **Source originelle :**  
-<u><em>amg_cycl_gre.csv</em></u> qui vient de l'Open data de Data Gouv
+<u><em>amg_cycl_gre.csv</em></u> qui vient de l'Open data de Data Gouv  
 **Taille :** 400 Ko
 
 <u><em>Fichier Population_gre_str.xlsx</em></u>  
