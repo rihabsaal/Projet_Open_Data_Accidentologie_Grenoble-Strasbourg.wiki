@@ -8,7 +8,7 @@ Mots clés : accidents, vélo, cyclable, aménagement, pistes, population
 **Contenu :**  
 Ce fichier représente les accidents, de 2005 à 2021, dans lesquels au moins une personne à vélo a été impliquée.  
 **Source originelle :**  
-Ce dataset a été utilisé et construit grâce au jeu de donnée pouvant être trouvé sur site Open Data Koumoul : https://opendata.koumoul.com/datasets/accidents-velos  
+Ce fichier a été utilisé et construit grâce au jeu de donnée pouvant être trouvé sur site Open Data Koumoul : https://opendata.koumoul.com/datasets/accidents-velos  
 **Taille :** 518 Ko 
 
 <u><em>Fichier pistes_strasbourg.csv</em></u>  
